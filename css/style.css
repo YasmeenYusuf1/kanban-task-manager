@@ -1,0 +1,211 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f5f8fb;
+}
+nav {
+  background: linear-gradient(to right, #5039f6, #9811fb);
+  height: 70px;
+}
+.left h2 {
+  font-size: 20px;
+  font-weight: 700;
+}
+.fa-table-columns {
+  font-size: 30px;
+}
+.left {
+  width: 120px;
+}
+.plus {
+  background-color: #a649fb;
+  width: 40px;
+  height: 40px;
+}
+.plus:hover {
+  background-color: #b15efb;
+}
+h5 {
+  font-size: 14px;
+  font-weight: 500;
+  color: oklch(0.372 0.044 257.287);
+  margin: 0px;
+}
+.fa-heading,
+.fa-calendar,
+.fa-flag,
+.fa-align-left {
+  color: #97a7c4;
+}
+.cancel,
+.add {
+  width: 223px;
+}
+.cancel {
+  background-color: #e2e8f0;
+}
+.add {
+  background-color: #4f39f6;
+}
+.to {
+  font-size: 16px;
+  font-weight: 600;
+  color: oklch(0.279 0.041 260.031);
+}
+.clipboard {
+  width: 35px;
+  height: 35px;
+  background-color: #f1f5f9;
+}
+.fa-clipboard-list {
+  color: #62748e;
+}
+h6 {
+  margin: 0px;
+}
+.counter {
+  font-size: 12px;
+  font-weight: 400;
+  color: oklch(0.704 0.04 256.788);
+}
+
+.fa-folder-open {
+  font-size: 40px;
+  color: #c5cedb;
+}
+.tasks h5 {
+  font-size: 14px;
+  font-weight: 400;
+  color: oklch(0.704 0.04 256.788);
+}
+
+.item {
+  min-height: 600px;
+  border: 2px solid #f1f4f6;
+  background-color: white;
+}
+.fa-spinner {
+  color: #fe9a01;
+}
+.spinner {
+  width: 35px;
+  height: 35px;
+  background-color: #fffbeb;
+}
+.fa-circle-check {
+  color: #00bc7d;
+}
+.check {
+  width: 35px;
+  height: 35px;
+  background-color: #ecfdf5;
+}
+.tas h6 {
+  font-size: 10px;
+  font-weight: 500;
+  color: oklch(0.704 0.04 256.788);
+}
+.fa-circle {
+  font-size: 10px;
+  color: oklch(0.704 0.04 256.788);
+}
+.fa-trash,
+.fa-pencil-alt {
+  color: white;
+  font-size: 16px;
+  font-weight: 400;
+}
+.taskCard:hover .fa-trash {
+  color: oklch(0.704 0.04 256.788);
+}
+.taskCard:hover .fa-pencil-alt {
+  color: oklch(0.704 0.04 256.788);
+}
+.taskCard {
+  border: 3px solid #f7f8f9;
+  padding: 20px;
+}
+.taskT {
+  font-size: 16px;
+  font-weight: 600;
+  color: oklch(0.279 0.041 260.031);
+}
+.taskD {
+  font-size: 14px;
+  font-weight: 400;
+  color: oklch(0.554 0.046 257.417);
+}
+.taskP {
+  background-color: #eff6ff;
+ width: fit-content;
+}
+.circle2 {
+  color: oklch(0.546 0.245 262.881);
+  font-size: 10px;
+}
+.pr {
+  font-size: 15px;
+  font-weight: 600;
+  color: oklch(0.546 0.245 262.881);
+}
+.cal2,
+.fa-clock {
+  color: oklch(0.704 0.04 256.788);
+  font-size: 10px;
+}
+.dat,
+.time {
+  font-size: 12px;
+  font-weight: 400;
+  color: oklch(0.704 0.04 256.788);
+}
+.startBtn{
+  background-color: #fef3c6;
+  color: oklch(0.555 0.163 48.998);
+  font-size: 11px;
+  font-weight: 600;
+}
+.startBtn:hover{
+  background-color: #fee685;
+}
+.fa-play{
+  color: oklch(0.555 0.163 48.998);
+}
+
+.completeBtn{
+  background-color: #d0fae5;
+  color: oklch(0.508 0.118 165.612);
+  font-size: 11px;
+  font-weight: 600;
+}
+.completeBtn:hover{
+  background-color: #a4f4cf;
+}
+.addTaskBtn:hover{
+  background-color: #432dd7;
+}
+.fa-trash{
+  cursor: pointer;
+}
+.priority-high {
+  background-color: #fee2e2 !important;
+}
+.priority-high .circle2,
+.priority-high .pr {
+  color: #dc2626 !important;
+}
+
+.priority-medium {
+  background-color: #fed7aa !important;
+}
+.priority-medium .circle2,
+.priority-medium .pr {
+  color: #ea580c !important;
+}
+
+.priority-low {
+  background-color: #eff6ff !important;
+}
+.priority-low .circle2,
+.priority-low .pr {
+  color: #2563eb !important;
+}
